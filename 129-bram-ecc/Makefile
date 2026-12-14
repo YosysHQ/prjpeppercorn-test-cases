@@ -1,3 +1,5 @@
 TEST_CASE := bram-ecc
-NEXTPNR_PARAMS := -o allow-unconstrained # no need for ccf
+YOSYS_PARAM := -nomx8
+NEXTPNR_PARAMS := -o allow-unconstrained -o ram-ecc-init=encode
+
 include ../makefile.inc
